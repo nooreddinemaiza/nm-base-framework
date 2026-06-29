@@ -101,12 +101,6 @@ nm-base-framework/
 git clone https://github.com/nooreddinemaiza/nm-base-framework.git
 cd nm-base-framework
 
-# Install dependencies
-composer install
-
-# Copy and configure environment
-cp .env.example .env
-
 # Start a local server
 php -S localhost:8000 -t public/
 ```
